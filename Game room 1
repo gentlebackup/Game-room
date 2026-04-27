@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BattleBets - Game Room</title>
+    <style>
+        body {
+            background: #0a0a0a;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .hero {
+            background: linear-gradient(black, #1a0033);
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .neon {
+            color: #00ff9d;
+            text-shadow: 0 0 20px #00ff9d;
+            font-size: 48px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1 class="neon">BATTLE<span style="color:#00ccff">BETS</span></h1>
+        <p style="font-size:22px;">1v1 • BATTLES • BIG WINS</p>
+        <button style
